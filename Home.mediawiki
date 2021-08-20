@@ -1,0 +1,3 @@
+Welcome to the micre-methods wiki!
+
+You can use MediaWiki markup and link to [[details]].
